@@ -20,3 +20,14 @@ systemctl start nginx
 systemctl status nginx
 ```
 :bulb: `Systemctl`-komennosta poistutaan näppäinkomennolla `CTRL`+`C`.
+
+# Hakemistot ja asetukset
+
+Oletushakemisto html-dokumenteille on `/var/www/html`. Hakemistoon voi siityä suoraan komennolla:
+```shell
+cd /var/www/html
+```
+Asennuksen mukaisen aloitussivun sisältöä voi muokata **nano**-editorilla:
+```shell
+nano index.nginx-debian.html
+```
