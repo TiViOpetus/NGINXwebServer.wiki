@@ -31,3 +31,18 @@ Asennuksen mukaisen aloitussivun sisältöä voi muokata **nano**-editorilla:
 ```shell
 nano index.nginx-debian.html
 ```
+## Suomenkieliset sivustot
+Kun tehdään sivuja suomeksi, pitää muista lisätä kieliasetus sivun otsaketietoihin:
+```html
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kielekkeen teksti</title>
+</head>
+<body>
+    <p>Sivun varsinainen sisältö tulee tähän</p>
+</body>
+</html>
+```
