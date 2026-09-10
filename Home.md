@@ -19,4 +19,4 @@ systemctl start nginx
 ```shell
 systemctl status nginx
 ```
-
+:bulb: `Systemctl`-komennosta poistutaan näppäinkomennolla `CTRL`+`C`.
