@@ -46,3 +46,26 @@ Kun tehdään sivuja suomeksi, pitää muista lisätä kieliasetus sivun otsaket
 </body>
 </html>
 ```
+## Pääasetustiedosto
+
+Asetuksiin liittyvät tiedostot löytyvät Linux-järjestelmistä yleensä `etc`-hakemistosta:
+Todennäköisimmin käytössä oleva konfiguraatio on asennuksen jälkeen hakmistossa `/etc/nginx/sites-enabled` nimellä `default`.
+
+Olennaisimmat asetukset kertovat, mistä hakemistosta www-sivujen aineistot löytyvät ja mikä on kotisivun nimi:
+```shell
+root /var/www/html;
+
+	# Add index.php to the list if you are using PHP
+	index index.html index.htm;
+
+	server_name _;
+```
+
+Jos konfiguraatiota muokataan, NGINX-palvelin pitää käynnistää uudelleen tai vähintäänkin ladata konfiguraatiotiedostot uudelleen.
+
+```shell
+systemctl reload nginx
+```
+```shell
+systemctl restart nginx
+```
